@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Our full menu: hot and cold drinks, snacks and desserts with prices, plus how to order and opening hours.">
+    <title>Menu | Spice Route Café</title>
+</head>
+<body>
+    <header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+        
+    </nav>
+    </header>
+    <hr>
+    <main>
+    <h1>Book a table</h1>
+    <p>call <a href="tel:+91 80000 00000">+91 80000 00000</a> or email <a href="mailto:hello@spiceroute.example">hello@spiceroute.example</a>, or book online below</p>
+    <form>
+        <p>
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" required/>
+        </p>
+        <p>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required/>
+        </p>
+        <p>
+            <label for="mobile">Phone</label>
+            <input type="tel" id="mobile" name="mobile" required/>
+        </p>
+        <p>
+            <label for="Date">Date</label>
+            <input type="date" id="Date" name="Date" required/>
+        </p>
+        <p>
+            <label for="Time">Time</label>
+            <input type="time" id="Time" name="Time" required/>
+        </p>
+        <p>
+            <label for="guests">Guest</label>
+            <input type="number" id="guests" name="guests" min="1" max="10" required>
+        </p>
+        <fieldset>
+          <legend>Seating</legend>
+          <input type="radio" id="indoor" name="seating" value="indoor">
+          <label for="indoor">Indoor</label>
+          <input type="radio" id="outdoor" name="seating" value="outdoor">
+          <label for="outdoor">Outdoor</label>
+        </fieldset>
+        <p>
+          <label for="occasion">Occasion</label>
+          <select id="occasion" name="occasion" required>
+            <option>None</option>
+            <option>Birthday</option>
+            <option>Anniversary</option>
+          </select>
+        </p>
+        <p>
+          <label for="requests">Special requests</label><br>
+          <textarea id="requests" name="requests" rows="3" required></textarea>
+        </p>
+        <p>
+           <input type="checkbox" id="agree" name="agree" required>
+           <label for="agree">I agree to the booking policy</label>
+        </p>
+        <button type="submit">Book my table</button>
+    </form>
+    </main>
+    <hr>
+    <footer>
+        <h2>Visit us</h2>
+        <p>12 Lake View Road, Bengaluru 560001</p>
+        <p><a href="tel:+91 80000 00000"> Call +91 80000 00000</a></p>
+        <p><a href="mailto:hello@spiceroute.example">hello@spiceroute.example</a></p>
+        <p><a href="https://www.instagram.com/">Follow us on Instagram</a></p>
+        <p><a href="https://maps.google.com/?q=Bengaluru">Find us on the map</a></p>
+        <p><a href="#top">Back to top</a></p>
+        <p>Spice Route Café · 12 Lake View Road, Bengaluru 560001 . <a href="tel:+91 80000 00000"> Call +91 80000 00000</a></p>
+    </footer>
+</body>
+</html>
